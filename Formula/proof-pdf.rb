@@ -10,19 +10,19 @@ class ProofPdf < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/release-art/proofpress/releases/download/v0.4.0/proof-pdf-0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "89ceff8447b92582cb6a3179a1151f403de379370762194db17a294a8eb379b8"
+      url "https://github.com/release-art/proofpress/releases/download/v0.5.0/proof-pdf-0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "978cfabc5546c78963bd041d8f8b6024d60644e70f0be364a344d1b976ef8948"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/release-art/proofpress/releases/download/v0.4.0/proof-pdf-0.4.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c95b029ef235ee4d23a0060d70c31810d9865233fc858311b328a1a12246ba76"
+      url "https://github.com/release-art/proofpress/releases/download/v0.5.0/proof-pdf-0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "76db485202d1328e3cc7b4eb6046ed37757dc0dc1f9b1abf5baad04e8fec1152"
     end
     on_arm do
-      url "https://github.com/release-art/proofpress/releases/download/v0.4.0/proof-pdf-0.4.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "77960a39a525796561c64732305cf2930a755b498d5fd819cc1487c03c6430c6"
+      url "https://github.com/release-art/proofpress/releases/download/v0.5.0/proof-pdf-0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c3bcb2efd803856c4a2c2c212d9384c2a9642934cf8ad34a41b047e9473bd34d"
     end
   end
 
