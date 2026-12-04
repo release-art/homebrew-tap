@@ -10,23 +10,23 @@ class TfProject < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/release-art/tf-project/releases/download/v0.4.0/tf-project-0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a7e77f54b5302cfced90199c75585e26284b5d3550acdf01668b0c7c1bf8155b"
+      url "https://github.com/release-art/tf-project/releases/download/v0.5.0/tf-project-0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "4dd474e255396f97c23d4e1f5ad2ba80e73d9ecb70994849a0ec8a160e52f6c7"
     end
     on_intel do
-      url "https://github.com/release-art/tf-project/releases/download/v0.4.0/tf-project-0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "5ae820cb1891bd74f37a37e664fd2a72b7b7ddf8c13086da4509bcf7eb0e737a"
+      url "https://github.com/release-art/tf-project/releases/download/v0.5.0/tf-project-0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "abae9e05c63235dc9c91ea38dc0fedef813245f225c948e2871fa353f4d238e8"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/release-art/tf-project/releases/download/v0.4.0/tf-project-0.4.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6af112aa2a4bd3189edbe2040f383472fe5ec6c7a9eda21a14082771b4d246c3"
+      url "https://github.com/release-art/tf-project/releases/download/v0.5.0/tf-project-0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d242aaa5effff7a433c82246d8c14c22b4a6a5fcaf4e15ecc86e9c11f3b26cc1"
     end
     on_arm do
-      url "https://github.com/release-art/tf-project/releases/download/v0.4.0/tf-project-0.4.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "dbad5d56f069b7c60b829a6d7ee0779c3f8f3ee9bbc486d4d901005416dfcde0"
+      url "https://github.com/release-art/tf-project/releases/download/v0.5.0/tf-project-0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9f85a3ff092ed989b14602376745e6af049bc3c21c429ac4211a128b13b40cf0"
     end
   end
 
