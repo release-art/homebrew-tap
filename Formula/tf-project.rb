@@ -36,6 +36,6 @@ class TfProject < Formula
 
   test do
     assert_equal version.to_s, shell_output("#{bin}/tfp --version").strip
-    assert_match "Could not find tf_project.toml", shell_output("#{bin}/tfp status 2>&1", 1)
+    assert_match "No tf_project.toml", shell_output("#{bin}/tfp status 2>&1", 1)
   end
 end
